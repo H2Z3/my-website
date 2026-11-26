@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f9eae1;
+    color: #422209;
+    font-size: 1.5vw;
+    line-height: 1.5;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* Sidhuvud */
+.page-header {
+    background-color: #4a2c15;
+    padding: 20px;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-picture {
+    background-image: url(../sju-sorters-kakor/Bilder/header_picture.jpg);
+    width: 75px;
+    height: 75px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 20%;
+    box-shadow: 0px 0px 3px #f8ebe3;
+}
+
+h1 {
+    color: #f1ddd0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 4vw;
+    text-align: center; 
+}
+
+/* Tar bort linje under länk */
+a {
+    color: #422209;
+    text-decoration: none;
+    font-size: 1.7vw;
+}
+
+/* När man för muspekaren över länken byts färg på text och bakgrund */
+a:hover {
+    color: #0d6efd;
+}
+
+/* Navigenringmeny */
+#menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1.5px solid #9c8470;
+    background-color: #f9f0ea;
+}
+
+/* Introduktion */
+.intro-design {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+.intro-text {
+    padding: 0px 20px;
+}
+
+#intro {
+    background-color: #c0926a;
+    box-shadow: 0px 0px 5px #422209;
+    color: #422209;
+    border: 2px solid #422209;
+    margin: 80px 40px;
+    border-radius: 20px;
+    padding: 25px;
+}
+
+/* Recept */
+.recipe-design {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+article {
+    color: #e9dfd8;
+    background-color: #7a5c43;
+    box-shadow: 0px 0px 5px #422209;
+    border: 2px solid #422209;
+    margin: 80px 40px;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.ingredients, .instructions {
+    padding: 0px 20px;
+}
+
+h3 {
+    margin-top: 0;
+}
+
+figure {
+    margin: 0;
+}
+
+figcaption {
+    font-size: 1.2vw;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px 20px 0 0;
+}
+
+/* Referens */
+footer {
+    background-color: #4a2c15;
+    color: #f1ddd0;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: #e0afa0;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin-bottom: 0;
+}
