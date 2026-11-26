@@ -24,7 +24,7 @@ body {
 }
 
 .header-picture {
-    background-image: url(../sju-sorters-kakor/Bilder/header_picture.jpg);
+    background-image: url(images/header_picture.jpg);
     width: 75px;
     height: 75px;
     background-size: cover;
